@@ -43,3 +43,60 @@ h1 {
   margin-left: 22px;
   margin-right: 22px;
 }
+
+hr {
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+
+#content-list {
+  margin-top: 64px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+#title-list p {
+  margin-bottom: 64px;
+}
+
+.card-travel {
+  margin-bottom: 42px;
+}
+
+.card-travel h3 {
+  font-size: 28px;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+.card-travel h4,
+.card-travel ul {
+  font-weight: bold;
+}
+
+main p {
+  text-align: center;
+}
+
+.historia {
+  color: #0c51a7;
+}
+
+.casais {
+  color: #591b98;
+}
+
+.familias {
+  color: #e5245e;
+}
+
+.orcamento {
+  color: #e95e10;
+}
